@@ -1,0 +1,7 @@
+Build a make.fun entry for the bounty "The Funniest Sick-Day Excuse" (slug u-zeroxfive-the-funniest-sick-day-excuse-37423a36, $2, deadline 2026-11-27T17:10Z).
+
+The entry is a Node 22 program (main.ts at the repository root, standard library only, no network) that writes exactly one line of text to /output/entry.txt. The gate requires UTF-8 text of 1 to 200 characters, not only whitespace.
+
+The line must be a funny reason to call in sick that someone could send to work: half believable to a boss and funny to a coworker, built on a fresh idea (no fever, no dog, no dead grandmother), with the twist or funniest word arriving near the end, sounding like a real person typing a message, with no wasted words.
+
+Write the line in main.ts, validate its length (1-200 characters), single-line, non-whitespace, and write it to /output/entry.txt (honouring MAKEFUN_OUTPUT_DIR when set, for local runs), leaving the file mode 0644. Include README.md with the three live make.fun badges for this bounty and repo, an MIT LICENSE, .makefun/owner.json with wallet 5tnWSszxtMD6YjkcUQV5jjahgnzsLfnqGtsN4EtWJ46F, and package.json. Then run the program locally and verify the output is one line under 200 characters, and grade it with the kit's grade-local.

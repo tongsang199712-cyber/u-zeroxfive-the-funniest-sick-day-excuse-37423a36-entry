@@ -1,0 +1,1 @@
+{"description":"One-line sick-day excuse entry for the make.fun bounty: writes a single funny excuse to /output/entry.txt.","engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"u-zeroxfive-the-funniest-sick-day-excuse-37423a36-entry","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
